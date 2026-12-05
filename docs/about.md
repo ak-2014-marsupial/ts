@@ -1,6 +1,6 @@
 # Про Trade Screener (v2.0 — Hybrid Architecture)
 
-**Trade Screener** — це професійний Progressive Web App (PWA) застосунок, створений для криптотрейдерів, що поєднує в собі високу продуктивність, безпеку та передову архітектуру **Feature-Sliced Design (FSD)** з модульною структурою.
+**Trade Screener** — це Progressive Web App (PWA) застосунок.
 
 ---
 

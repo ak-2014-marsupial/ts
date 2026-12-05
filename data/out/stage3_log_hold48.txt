@@ -1,0 +1,93 @@
+WebSocket server error: Port 24678 is already in use
+Метрика: ΣR з виходом по close через 4 год
+Базова лінія (v3 як у сесіях, rangeEma увімкнено скрізь):
+     6.57R  37 угод WR 49% | 10-53   1.0 (11)  15-02   7.3 (10)  18-04  -1.7 (16) | tp1.5 intra40 os1 oi0.25 rng1 atr0.8 buf1.5 smin40 top15 w:impulse cs0.035
+
+### A: 3456 варіантів за 297 с (≥ 30 угод: 2811)
+Топ-15 за ΣR:
+   108.23R 170 угод WR 43% | 10-53  11.5 (50)  15-02  59.2 (52)  18-04  37.6 (68) | tp4 intra- os1 oi- rng1 atr0.5 buf1 smin40 top15 w:impulse cs0.035
+   104.95R 145 угод WR 48% | 10-53  10.0 (43)  15-02  50.0 (45)  18-04  44.9 (57) | tp4 intra- os1 oi- rng1 atr0.8 buf1 smin40 top15 w:impulse cs0.035
+   103.52R 118 угод WR 53% | 10-53   4.3 (32)  15-02  55.9 (38)  18-04  43.3 (48) | tp4 intra- os1 oi0 rng1 atr0.8 buf1.5 smin40 top15 w:impulse cs0.035
+   102.42R 125 угод WR 54% | 10-53   6.9 (36)  15-02  56.0 (38)  18-04  39.5 (51) | tp4 intra- os1 oi- rng1 atr0.8 buf1.5 smin40 top15 w:impulse cs0.035
+    98.78R 181 угод WR 43% | 10-53  10.1 (51)  15-02  63.0 (60)  18-04  25.6 (70) | tp4 intra- os0 oi- rng1 atr0.5 buf1 smin40 top15 w:impulse cs0.035
+    98.62R 155 угод WR 48% | 10-53   9.0 (44)  15-02  56.6 (53)  18-04  33.0 (58) | tp4 intra- os0 oi- rng1 atr0.8 buf1 smin40 top15 w:impulse cs0.035
+    97.88R 118 угод WR 58% | 10-53  11.7 (35)  15-02  51.3 (37)  18-04  34.9 (46) | tp4 intra- os1 oi- rng1 atr1.2 buf1 smin40 top15 w:impulse cs0.035
+    97.72R 126 угод WR 59% | 10-53  10.8 (36)  15-02  54.8 (43)  18-04  32.1 (47) | tp4 intra- os0 oi- rng1 atr1.2 buf1 smin40 top15 w:impulse cs0.035
+    97.69R 132 угод WR 46% | 10-53  -0.7 (36)  15-02  64.1 (39)  18-04  34.2 (57) | tp4 intra- os1 oi0 rng1 atr0.5 buf1.5 smin40 top15 w:impulse cs0.035
+    97.49R 129 угод WR 59% | 10-53   8.5 (39)  15-02  52.3 (41)  18-04  36.7 (49) | tp3 intra- os1 oi- rng1 atr1.2 buf1 smin40 top15 w:impulse cs0.035
+    97.28R 134 угод WR 49% | 10-53   1.4 (40)  15-02  63.6 (38)  18-04  32.3 (56) | tp4 intra- os1 oi- rng1 atr0.5 buf1.5 smin40 top15 w:impulse cs0.035
+    97.08R 111 угод WR 58% | 10-53   8.1 (31)  15-02  50.7 (38)  18-04  38.3 (42) | tp4 intra- os1 oi0 rng1 atr1.2 buf1 smin40 top15 w:impulse cs0.035
+    95.57R 134 угод WR 46% | 10-53   7.0 (38)  15-02  42.4 (43)  18-04  46.2 (53) | tp4 intra- os1 oi0 rng1 atr0.8 buf1 smin40 top15 w:impulse cs0.035
+    95.50R 135 угод WR 54% | 10-53   5.9 (37)  15-02  59.6 (45)  18-04  30.0 (53) | tp4 intra- os0 oi- rng1 atr0.8 buf1.5 smin40 top15 w:impulse cs0.035
+    95.42R 131 угод WR 58% | 10-53   8.9 (35)  15-02  54.2 (45)  18-04  32.4 (51) | tp4 intra- os0 oi- rng1 atr0.8 buf2 smin40 top15 w:impulse cs0.035
+Топ-10 за найгіршою сесією:
+    39.65R  67 угод WR 46% | 10-53  12.7 (19)  15-02  13.8 (23)  18-04  13.1 (25) | tp4 intra20 os0 oi0.5 rng0 atr0.8 buf2 smin40 top15 w:impulse cs0.035
+    97.88R 118 угод WR 58% | 10-53  11.7 (35)  15-02  51.3 (37)  18-04  34.9 (46) | tp4 intra- os1 oi- rng1 atr1.2 buf1 smin40 top15 w:impulse cs0.035
+   108.23R 170 угод WR 43% | 10-53  11.5 (50)  15-02  59.2 (52)  18-04  37.6 (68) | tp4 intra- os1 oi- rng1 atr0.5 buf1 smin40 top15 w:impulse cs0.035
+    80.00R 139 угод WR 62% | 10-53  11.1 (40)  15-02  46.4 (43)  18-04  22.5 (56) | tp2 intra- os1 oi- rng1 atr1.2 buf1 smin40 top15 w:impulse cs0.035
+    97.72R 126 угод WR 59% | 10-53  10.8 (36)  15-02  54.8 (43)  18-04  32.1 (47) | tp4 intra- os0 oi- rng1 atr1.2 buf1 smin40 top15 w:impulse cs0.035
+    81.61R 146 угод WR 62% | 10-53  10.3 (41)  15-02  50.6 (50)  18-04  20.7 (55) | tp2 intra- os0 oi- rng1 atr1.2 buf1 smin40 top15 w:impulse cs0.035
+    98.78R 181 угод WR 43% | 10-53  10.1 (51)  15-02  63.0 (60)  18-04  25.6 (70) | tp4 intra- os0 oi- rng1 atr0.5 buf1 smin40 top15 w:impulse cs0.035
+   104.95R 145 угод WR 48% | 10-53  10.0 (43)  15-02  50.0 (45)  18-04  44.9 (57) | tp4 intra- os1 oi- rng1 atr0.8 buf1 smin40 top15 w:impulse cs0.035
+    86.54R 115 угод WR 61% | 10-53  10.0 (33)  15-02  47.6 (36)  18-04  28.9 (46) | tp4 intra- os1 oi- rng1 atr1.2 buf2 smin40 top15 w:impulse cs0.035
+    65.36R  76 угод WR 57% | 10-53   9.6 (22)  15-02  19.1 (20)  18-04  36.6 (34) | tp4 intra- os1 oi0.25 rng1 atr0.8 buf2 smin40 top15 w:impulse cs0.035
+Середній ΣR за значенням осі (A, усі варіанти):
+  tp           1: 10.91  1.5: 18.45  2: 24.60  2.5: 28.23  3: 31.02  4: 36.70
+  minIntraday  null: 38.90  20: 34.81  40: 14.80  60: 11.44
+  oversold     true: 22.58  false: 27.39
+  minOi        null: 39.65  0: 31.40  0.25: 16.97  0.5: 11.92
+  rangeEma     true: 29.32  false: 20.65
+  atrMult      0.5: 21.36  0.8: 26.98  1.2: 26.63
+  slBufAtr     1: 20.32  1.5: 24.68  2: 29.96
+
+### B: 2700 варіантів за 297 с
+   115.62R 141 угод WR 50% | 10-53   9.8 (43)  15-02  54.5 (44)  18-04  51.4 (54) | tp4 intra- os1 oi- rng1 atr0.8 buf1 smin55 top15 w:impulse cs0.08
+   115.62R 141 угод WR 50% | 10-53   9.8 (43)  15-02  54.5 (44)  18-04  51.4 (54) | tp4 intra- os1 oi- rng1 atr0.8 buf1 smin40 top15 w:impulse cs0.08
+   115.28R 168 угод WR 43% | 10-53  11.2 (50)  15-02  60.1 (51)  18-04  43.9 (67) | tp4 intra- os1 oi- rng1 atr0.5 buf1 smin40 top15 w:balance cs0.035
+   114.84R 171 угод WR 43% | 10-53  11.2 (50)  15-02  59.9 (54)  18-04  43.8 (67) | tp4 intra- os1 oi- rng1 atr0.5 buf1 smin55 top15 w:impulse cs0.08
+   114.84R 171 угод WR 43% | 10-53  11.2 (50)  15-02  59.9 (54)  18-04  43.8 (67) | tp4 intra- os1 oi- rng1 atr0.5 buf1 smin40 top15 w:impulse cs0.08
+   112.27R 143 угод WR 48% | 10-53   9.8 (43)  15-02  51.3 (44)  18-04  51.2 (56) | tp4 intra- os1 oi- rng1 atr0.8 buf1 smin40 top15 w:balance cs0.035
+   111.47R 125 угод WR 56% | 10-53   6.7 (36)  15-02  59.4 (38)  18-04  45.4 (51) | tp4 intra- os1 oi- rng1 atr0.8 buf1.5 smin40 top15 w:impulse cs0.08
+   111.46R 125 угод WR 56% | 10-53   6.7 (36)  15-02  59.4 (38)  18-04  45.4 (51) | tp4 intra- os1 oi- rng1 atr0.8 buf1.5 smin55 top15 w:impulse cs0.08
+   111.32R 116 угод WR 55% | 10-53   4.3 (32)  15-02  55.5 (37)  18-04  51.5 (47) | tp4 intra- os1 oi0 rng1 atr0.8 buf1.5 smin40 top15 w:balance cs0.08
+   111.09R 170 угод WR 50% | 10-53   0.3 (53)  15-02  66.8 (54)  18-04  44.0 (63) | tp4 intra- os0 oi- rng1 atr0.8 buf1 smin40 top25 w:noOi cs0.08
+   110.77R 116 угод WR 55% | 10-53   4.3 (32)  15-02  55.0 (37)  18-04  51.5 (47) | tp4 intra- os1 oi0 rng1 atr0.8 buf1.5 smin55 top15 w:balance cs0.08
+   110.54R 139 угод WR 49% | 10-53  10.5 (42)  15-02  47.8 (42)  18-04  52.3 (55) | tp4 intra- os1 oi- rng1 atr0.8 buf1 smin55 top15 w:balance cs0.035
+   109.89R 122 угод WR 56% | 10-53   7.4 (35)  15-02  56.7 (37)  18-04  45.8 (50) | tp4 intra- os1 oi- rng1 atr0.8 buf1.5 smin55 top15 w:balance cs0.035
+   109.84R 162 угод WR 44% | 10-53  12.3 (49)  15-02  52.6 (47)  18-04  45.0 (66) | tp4 intra- os1 oi- rng1 atr0.5 buf1 smin55 top15 w:balance cs0.035
+   109.74R 123 угод WR 55% | 10-53   6.7 (36)  15-02  57.3 (37)  18-04  45.8 (50) | tp4 intra- os1 oi- rng1 atr0.8 buf1.5 smin40 top15 w:balance cs0.035
+Середній ΣR за значенням осі (B):
+  scoreMin       40: 86.76  55: 81.84  70: 63.21
+  topN           10: 74.60  15: 79.57  20: 76.20  25: 78.72
+  weights        impulse: 92.15  balance: 80.47  noOi: 62.90  noSpread: 57.96  rangeHeavy: 92.90
+  criticalSpread 0.035: 76.00  0.05: 77.06  0.08: 78.75
+
+### C: обмеження часу утримання (оцінка поверх брокера; позиції після ліміту закриваються по close)
+  1h: -0.5  2h: 3.8  4h: 6.6  8h: 6.6  ∞: 6.6  | tp1.5 intra40 os1 oi0.25 rng1 atr0.8 buf1.5 smin40 top15 w:impulse cs0.035
+  1h: 23.7  2h: 54.8  4h: 115.6  8h: 188.7  ∞: 189.8  | tp4 intra- os1 oi- rng1 atr0.8 buf1 smin55 top15 w:impulse cs0.08
+  1h: 23.7  2h: 54.8  4h: 115.6  8h: 188.7  ∞: 189.8  | tp4 intra- os1 oi- rng1 atr0.8 buf1 smin40 top15 w:impulse cs0.08
+  1h: 21.1  2h: 53.5  4h: 115.3  8h: 177.7  ∞: 175.1  | tp4 intra- os1 oi- rng1 atr0.5 buf1 smin40 top15 w:balance cs0.035
+  1h: 19.2  2h: 49.6  4h: 114.8  8h: 174.5  ∞: 172.0  | tp4 intra- os1 oi- rng1 atr0.5 buf1 smin55 top15 w:impulse cs0.08
+  1h: 19.2  2h: 49.6  4h: 114.8  8h: 174.5  ∞: 172.0  | tp4 intra- os1 oi- rng1 atr0.5 buf1 smin40 top15 w:impulse cs0.08
+
+### D: leave-one-session-out (вибір на двох сесіях, перевірка на третій)
+  тест 10-53: вибрано ΣR на інших 110.8 → на тесті 0.34R (53 угод); базова лінія на тесті 0.99R | tp4 intra- os0 oi- rng1 atr0.8 buf1 smin40 top25 w:noOi cs0.08
+  тест 15-02: вибрано ΣR на інших 62.7 → на тесті 47.80R (42 угод); базова лінія на тесті 7.26R | tp4 intra- os1 oi- rng1 atr0.8 buf1 smin55 top15 w:balance cs0.035
+  тест 18-04: вибрано ΣR на інших 75.9 → на тесті 28.21R (57 угод); базова лінія на тесті -1.67R | tp4 intra- os0 oi- rng1 atr0.5 buf1 smin40 top10 w:rangeHeavy cs0.035
+
+Сусіди найкращого (115.62R): одна вісь змінена
+  tp             1: 50.4  1.5: 63.5  2: 81.0  2.5: 87.7  3: 100.3  4*: 115.6
+  minIntraday    null*: 115.6  20: 88.9  40: 37.9  60: 15.8
+  oversold       true*: 115.6  false: 106.2
+  minOi          null*: 115.6  0: 96.0  0.25: 57.3  0.5: 27.7
+  rangeEma       true*: 115.6  false: 57.4
+  atrMult        0.5: 114.8  0.8*: 115.6  1.2: 108.1
+  slBufAtr       1*: 115.6  1.5: 111.5  2: 103.9
+  scoreMin       40: 115.6  55*: 115.6  70: 106.2
+  topN           10: 87.8  15*: 115.6  20: 95.5  25: 101.5
+  weights        impulse*: 115.6  balance: 107.8  noOi: 64.9  noSpread: 63.4  rangeHeavy: 108.9
+  criticalSpread 0.035: 105.0  0.05: 105.7  0.08*: 115.6
+
+Найкращий:
+   115.62R 141 угод WR 50% | 10-53   9.8 (43)  15-02  54.5 (44)  18-04  51.4 (54) | tp4 intra- os1 oi- rng1 atr0.8 buf1 smin55 top15 w:impulse cs0.08
+Сирі таблиці: /home/andrew/IdeaProjects/MyPetProjects/GitHub_published/TradeScreener/client/data/out/stage3_A.csv, stage3_B.csv. Усього 595 с
