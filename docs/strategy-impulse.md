@@ -52,7 +52,7 @@
 |---|---|
 | `rangeEma` | `longLowRange24h` < 24h Range < `longHighRange24h` (потрібен Range біля краю діапазону) |
 | `overbought` | RSI14 > `longRsiOverbought` |
-| `shortOnly` | будь-який LONG — увімкнений за замовчуванням (лише SHORT), див. [запобіжники](strategy-guards.md) |
+| `shortOnly` | будь-який LONG — вимкнений за замовчуванням (увімкнений — лише SHORT), див. [запобіжники](strategy-guards.md) |
 
 ### Крок 4. Рівні
 
