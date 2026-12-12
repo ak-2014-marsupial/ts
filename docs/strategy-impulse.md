@@ -26,7 +26,7 @@
 | `weakOi` | 5m OI Delta < `minOiDelta5m` |
 | `spread` | спред > min(`criticalSpread`, `maxSpreadPct`), але поріг не менший за 2 кроки ціни |
 | `turnover` | оборот < max(фільтр сесії, `minTurnoverUsd`) |
-| `weakIntraday` | Intraday < `minIntraday` або Intraday відсутній |
+| `weakIntraday` | Intraday < `minIntraday` або Intraday відсутній (мало свічок). З гілки 18 Intraday монет Top N у Paper рахується з повною історією OI — у сесіях до неї в частини монет складова OI була відсутня |
 | `extremeChange` | \|зміна 24h\| > `maxAbsChange24h` |
 
 ### Крок 2. Напрямок за EMA20 (блокуючі)
