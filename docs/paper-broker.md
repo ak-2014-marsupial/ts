@@ -131,5 +131,6 @@ MFE ≥ TP при результаті SL — ознака, що TP задале
 
 - [Запобіжники](strategy-guards.md)
 - [Стратегія Імпульс](strategy-impulse.md)
+- [Стратегія Watch List](strategy-watchlist.md) — єдина з ринковим входом (комісія taker, SL і TP з першої свічки) і виходом за часом через 48 год (статус «За часом»)
 - [Запит до LLM у Paper](paper-llm.md) — ордери з відповіді LLM у тому самому брокері
 - [Огляд модулів](screener-overview.md)
